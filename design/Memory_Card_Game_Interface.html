@@ -1,0 +1,352 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Card Challenge — Vektor</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="bc39d4714a675f22===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-purple': '#6538D4',
+        'deep-purple': '#382078',
+        'light-blue': '#EAF3FF',
+        'secondary-blue': '#BBD7FF',
+        'pure-white': '#FFFFFF',
+        'main-text': '#171827',
+        'secondary-text': '#777B8C',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#6538D4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EFE9FF',
+        'light-on-primary-container': '#382078',
+        'light-secondary': '#382078',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EAF3FF',
+        'light-on-secondary-container': '#171827',
+        'light-tertiary': '#BBD7FF',
+        'light-on-tertiary': '#171827',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#171827',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EAF3FF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F9FF',
+        'light-surface-container': '#EAF3FF',
+        'light-surface-container-high': '#DCEBFF',
+        'light-surface-container-highest': '#BBD7FF',
+        'light-on-surface': '#171827',
+        'light-surface-variant': '#EAF3FF',
+        'light-on-surface-variant': '#6B6E7E',
+        'light-outline': '#777B8C',
+        'light-outline-variant': '#D5E0F0',
+        'light-inverse-surface': '#171827',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#CEBDFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-md': '64px',
+        'section-lg': '88px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alatsi"', 'sans-serif'],
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'card-flip': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-flip': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-flip': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .perspective { perspective: 1000px; }
+    .card-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1); }
+    .card-inner.is-flipped { transform: rotateY(180deg); }
+    .card-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; transition: opacity 0.2s ease; }
+    .card-back { background: linear-gradient(135deg, #382078 0%, #6538D4 100%); }
+    .card-front { transform: rotateY(180deg); opacity: 0; pointer-events: none; }
+    .card-inner.is-flipped .card-front { opacity: 1; pointer-events: auto; }
+    .card-inner.is-flipped .card-back { opacity: 0; pointer-events: none; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex items-center justify-center p-4 sm:p-8">
+
+    <div class="w-full max-w-4xl rounded-2xl bg-light-surface border border-light-outline-variant shadow-2xl p-6 sm:p-10 flex flex-col gap-6">
+      <!-- Top Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-light-outline-variant">
+        <div>
+          <span class="font-label text-label-sm text-light-primary uppercase">Vektor Checkout Challenge</span>
+          <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Match All 8 Gadget Pairs</h1>
+          <p id="game-status" class="font-body text-body-md text-light-on-surface-variant mt-0.5">Memorize the gadget positions! Shuffling in <span id="memorize-timer" class="font-mono text-light-primary">5</span>s...</p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="rounded-lg bg-light-surface-container px-4 py-2 text-center">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Matched</p>
+            <p id="matched-count" class="font-title text-title-lg text-light-primary tabular-nums">0 / 8</p>
+          </div>
+          <div class="rounded-lg bg-light-surface-container px-4 py-2 text-center">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Attempts</p>
+            <p id="attempts-count" class="font-title text-title-lg text-light-on-surface tabular-nums">0</p>
+          </div>
+          <div class="rounded-lg bg-light-surface-container px-4 py-2 text-center">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Time</p>
+            <p id="elapsed-timer" class="font-mono text-title-lg text-light-on-surface tabular-nums">00:45</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+        <div id="progress-bar" class="h-full bg-light-primary transition-transform duration-300 origin-left" style="transform: scaleX(0.05);"></div>
+      </div>
+
+      <!-- 4x4 Card Grid (16 cards / 8 pairs) -->
+      <div id="card-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+        <!-- Cards injected/initialized by script -->
+      </div>
+
+      <!-- In-page Win Banner (hidden until 8/8 matched) -->
+      <div id="win-banner" hidden class="rounded-xl bg-success-container text-on-success-container p-5 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-[28px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">celebration</span>
+          <div>
+            <p class="font-title text-title-md">All 8 pairs matched! You unlocked 10% OFF.</p>
+            <p class="font-body text-body-sm">Claim your reward to apply it to your checkout total.</p>
+          </div>
+        </div>
+        <a href="../game-success/GameSuccessUnlocked.html" class="px-5 py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary">
+          Claim 10% Discount
+        </a>
+      </div>
+
+      <!-- Footer Controls -->
+      <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-light-outline-variant">
+        <button type="button" onclick="initGame()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-md border border-light-outline-variant font-label text-label-md text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>
+          <span>Restart Round</span>
+        </button>
+        <div class="flex items-center gap-3">
+          <a href="../game-success/GameSuccessUnlocked.html" class="px-4 py-2.5 rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-md hover:bg-light-primary hover:text-light-on-primary">
+            Preview Win Screen
+          </a>
+          <a href="../checkout/CheckoutPage.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">
+            Skip to Checkout
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="68b709b81a99e5fc===../../images/prod_headphones.jpg|||b44c8d0415f9eb14===../../images/prod_smartwatch.jpg|||861674e3b15c6bd6===../../images/prod_mouse.jpg|||9331d5499feeb43e===../../images/prod_speaker.jpg|||271622def1063b17===../../images/prod_earbuds.jpg|||cfe47b8b39c728bc===../../images/prod_charger.jpg|||2a5ed1e3f44976b3===../../images/prod_keyboard.jpg|||a29b99ed2acbacee===../../images/prod_smarthome.jpg">
+    const GADGETS = [
+      { id: 'headphones', name: 'Headphones', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQfulu9Xv8K0VUddb7rV85XHvdI4Z0UzxfYJ1siemTPqN7s0dhoEJLQvp1qCANl32CVOed8oVvrOJbLbYQh7jeUpztay1kXru_3p7MIKPaPPqFsudkA5VPPUhIlcSAVA2Mj2XDcKF4_f9lkqR2BEFi3AHRg-mc6D8lj_qevtxLsILVY1ycX7_c25sYa527wENCkkCU_oIELD4-qI45vPR6mXBKJtZdQqv5eSX9nk9N4UJ7QIpvrfBLLA' },
+      { id: 'smartwatch', name: 'Smartwatch', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCcHKhDh5X74d4OLzsD3AJbLTGM7ZHUJIgxWxZiUYB8k8jkPMIkNvpsK5harlGeFMBH72Z3iqVF2Zf-t_u22M5-0twq6KVmA5O4asuY3XKYhr09DHvrbIG-3qbxi7GPMmRF7YQqLLpYdPaWpP60XRo_SZMwlw_ZLHMzdY02EeGFwFA9o0qd408nqzEmqo574aVAeaMDWy60TAm37zLys1MtajiZ9n3jHSkeFHQK5UkCSylWIgKN1di8' },
+      { id: 'mouse', name: 'Gaming Mouse', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDOq6ysMBnEKI7rGFt2AO-W60w2hEJ3wGJ5vIT-VSoxmh9s6UN8bbToCgGvBpr6N_A5IV1vVrsdaS766LqZn3gby7DYkXGuSDiOd0lvMRTe9J0DlNISzlbriI3L-dVzWBu8EEku0iCpHH1k-iw897HEse1ol5QreKGgnVHAOhtWEjpcAEJk6qgnZUqwxqt2TvXzC4YZO9ncaRB1NQLCGkVoj-VfKOC87vYyx0ctULCZ6w_pvQ' },
+      { id: 'speaker', name: 'Bluetooth Speaker', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBhnTm-LkMpfpBICNVlkfknyHOfZlhVJ3S6zDvyY3qQen1gjB_KFsdadkSq79Na0iI8-eQ4Cpqqnh2eIlBT1XT7fvCnlD_XkIvVZR6lq3nqj64JD7OJ_k1GBF7x9ZG0XYCErj5xW9VyUZdcX_8UsGMBUCngpegdac1rSE6CI2aQLMm3I57pLrc6VPIyosAZkMQE6T7I5_4OjFhJEtH-mU9IZreP8_uVejPYWat5M_7kqOYc2vR6' },
+      { id: 'earbuds', name: 'Wireless Earbuds', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDvLdNitNNHrWHYDZjW3dI8SObHUHValk0naQ7ZSbVtez3YEotaEpJYDIPJgK0QVbEZeOw8O0rdBYL5ZDlagDBxiXQbyqvMHM4yScBKkjvAZExg9NJWr8adFqv1o3A1DsJ2IKQVtUIcxl0n9pFQwrWVQ4OrEGe6b8j30vw39s9-B0EJGRoCmJE7ZAbE3Wct-nXHBT8nAecqu9SdlT9G8wLeFjCyKYUmYtGapC0oyGmIAFAorkIl' },
+      { id: 'charger', name: 'Fast Charger', img: 'https://lh3.googleusercontent.com/aida/ALJJyrC6E60o0nF8kls8slVOKYo7hYPKXb2eXGThKzc19VBpwooYQpnfWGG7Cw7rDqBmBa7VxTIT2foIeZKVAzMDwCyXR3-Qew-UHAUvZMmYRx4_hSpiWBak8FxEm5xJMQbMqTeK0ByV319eaQEkB9ecku3AE3LwUrix08OYsTO5hBN8CsV5TD_e9zi6-jGDJUBuFliUOuwj6BP25uIsKiHrkxve8BRi_k2eNAgf7_dPN8Cfkw3Y8g4R' },
+      { id: 'keyboard', name: 'Mech Keyboard', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDyzYsPrH0nhraiUl5vOfrWelrQoczwm7EU2yVVh6VQfZMEjUjZD16n4Ul109BtFT4gUg7px_rV1MaFoQu_adt9DxermeIGWEDBfKwlBcp3NXiQ122XzhpD-hXXEXNrYg5Vj4j8YiXPj7vs6ZDuqW75ra9Iqx4tVDIPiJl_IS7X30BytlKdu4ZBUyPW2APrdBjCnZbDnDj8BPufpx9jZOAhjASQTFZi7sv9PJOz5Pk4xXw3IlNnBg' },
+      { id: 'smarthome', name: 'Smart Hub', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB5gnAnqYLdz0awbYxEpgoHxZ6Cw44Sr-gmFn_biatnm3V3HUbPJY72PPK60NBIScjp60Q86xbh_0mCGMkMlFq-aWoT7QNo0S6m__avx6FCbmtB854E3nTLox2L8_hGTqpT58QnyUZhzqovhqxuckxIrvMGoskIlqRt1WfrmXmZ2DTR38kBDD1M50I7kIF3v1B1Ve5v-xoZT3t9v0wnT4gaozGNLXrdjgjEN-t2S_IpCnSttaK2aYSL' }
+    ];
+
+    let deck = [];
+    let selected = [];
+    let matchedPairs = 0;
+    let attempts = 0;
+    let locked = true;
+    let memInterval = null;
+
+    function shuffle(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function renderCards(faceUp) {
+      const grid = document.getElementById('card-grid');
+      grid.innerHTML = '';
+      deck.forEach((item, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.dataset.index = idx;
+        btn.className = 'perspective h-32 sm:h-36 w-full focus:outline-none';
+        btn.innerHTML = `
+          <div class="card-inner ${faceUp ? 'is-flipped' : ''}" id="card-${idx}">
+            <div class="card-face card-back rounded-xl border-2 border-light-secondary flex flex-col items-center justify-center gap-1.5 shadow-md">
+              <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <rect width="36" height="36" rx="10" fill="rgba(255,255,255,0.15)"/>
+                <path d="M10 11L18 25L26 11" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="font-label text-label-sm text-light-on-primary/80 tracking-widest uppercase">Vektor</span>
+            </div>
+            <div class="card-face card-front rounded-xl bg-light-surface border-2 border-light-outline-variant p-2.5 flex flex-col items-center justify-center gap-1.5 shadow-sm">
+              <img src="${item.img}" alt="${item.name}" class="w-16 h-16 sm:w-20 sm:h-20 object-contain rounded-md">
+              <span class="font-label text-label-sm text-light-on-surface">${item.name}</span>
+            </div>
+          </div>
+        `;
+        btn.addEventListener('click', () => handleFlip(idx));
+        grid.appendChild(btn);
+      });
+    }
+
+    function handleFlip(idx) {
+      if (locked) return;
+      const cardEl = document.getElementById('card-' + idx);
+      if (!cardEl || cardEl.classList.contains('is-flipped')) return;
+
+      cardEl.classList.add('is-flipped');
+      const front = cardEl.querySelector('.card-front');
+      front.classList.remove('border-light-outline-variant');
+      front.classList.add('border-light-primary', 'bg-light-primary-container');
+      selected.push(idx);
+
+      if (selected.length === 2) {
+        locked = true;
+        attempts += 1;
+        document.getElementById('attempts-count').textContent = String(attempts);
+        const [a, b] = selected;
+        if (deck[a].id === deck[b].id) {
+          matchedPairs += 1;
+          document.getElementById('matched-count').textContent = matchedPairs + ' / 8';
+          document.getElementById('progress-bar').style.transform = 'scaleX(' + (matchedPairs / 8) + ')';
+          [a, b].forEach(i => {
+            const f = document.getElementById('card-' + i).querySelector('.card-front');
+            f.classList.remove('border-light-primary', 'bg-light-primary-container');
+            f.classList.add('border-light-tertiary', 'bg-light-surface-container');
+          });
+          selected = [];
+          locked = false;
+          if (matchedPairs === 8) {
+            document.getElementById('game-status').textContent = 'All pairs matched! Claim your 10% discount below.';
+            document.getElementById('win-banner').removeAttribute('hidden');
+          }
+        } else {
+          setTimeout(() => {
+            [a, b].forEach(i => {
+              const el = document.getElementById('card-' + i);
+              el.classList.remove('is-flipped');
+              const f = el.querySelector('.card-front');
+              f.classList.remove('border-light-primary', 'bg-light-primary-container');
+              f.classList.add('border-light-outline-variant');
+            });
+            selected = [];
+            locked = false;
+          }, 750);
+        }
+      }
+    }
+
+    function initGame() {
+      clearInterval(memInterval);
+      matchedPairs = 0;
+      attempts = 0;
+      selected = [];
+      locked = true;
+      document.getElementById('win-banner').setAttribute('hidden', '');
+      document.getElementById('matched-count').textContent = '0 / 8';
+      document.getElementById('attempts-count').textContent = '0';
+      document.getElementById('progress-bar').style.transform = 'scaleX(0.05)';
+      deck = shuffle([...GADGETS, ...GADGETS]);
+      renderCards(true);
+
+      let sec = 5;
+      const status = document.getElementById('game-status');
+      status.innerHTML = 'Memorize the gadget positions! Shuffling in <span id="memorize-timer" class="font-mono text-light-primary">5</span>s...';
+      memInterval = setInterval(() => {
+        sec -= 1;
+        const t = document.getElementById('memorize-timer');
+        if (t) t.textContent = String(sec);
+        if (sec <= 0) {
+          clearInterval(memInterval);
+          deck = shuffle(deck);
+          renderCards(false);
+          locked = false;
+          status.textContent = 'Cards shuffled! Tap two cards to find matching pairs.';
+        }
+      }, 1000);
+    }
+
+    initGame();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-display: var(--font-alatsi), "Alatsi", sans-serif;
+  --font-sans: var(--font-instrument-sans), "Instrument Sans", system-ui, sans-serif;
+  --font-mono: var(--font-red-hat-mono), "Red Hat Mono", monospace;
+
+  --color-primary: #6538D4;
+  --color-primary-deep: #382078;
+  --color-primary-container: #EFE9FF;
+  --color-inverse-primary: #CEBDFF;
+  --color-surface: #FFFFFF;
+  --color-surface-low: #F6F9FF;
+  --color-surface-container: #EAF3FF;
+  --color-surface-high: #DCEBFF;
+  --color-secondary-blue: #BBD7FF;
+  --color-ink: #171827;
+  --color-ink-secondary: #777B8C;
+  --color-ink-muted: #6B6E7E;
+  --color-border-soft: #D5E0F0;
+  --color-success: #15803D;
+  --color-success-bg: #DCFCE7;
+  --color-success-ink: #14532D;
+  --color-warning: #B45309;
+  --color-warning-bg: #FEF3C7;
+  --color-warning-ink: #78350F;
+  --color-danger: #BA1A1A;
+  --color-danger-bg: #FFDAD6;
+  --color-danger-ink: #93000A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #171827;
+    font-family: var(--font-instrument-sans), "Instrument Sans", system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-alatsi), "Alatsi", sans-serif;
+    letter-spacing: -0.015em;
+  }
+
+  .font-mono {
+    font-family: var(--font-red-hat-mono), "Red Hat Mono", monospace;
+  }
+}
+
+@layer utilities {
+  .hero-gradient {
+    background: linear-gradient(135deg, #EAF3FF 0%, #FFFFFF 48%, #EFE9FF 100%);
+  }
+
+  .promo-gradient {
+    background: linear-gradient(120deg, #382078 0%, #6538D4 55%, #4D2AB2 100%);
+  }
+
+  .modal-gradient {
+    background: linear-gradient(145deg, #382078 0%, #6538D4 60%, #4E28B3 100%);
+  }
+
+  .success-gradient {
+    background: linear-gradient(145deg, #382078 0%, #6538D4 100%);
+  }
+
+  .about-hero {
+    background: linear-gradient(135deg, #EAF3FF 0%, #FFFFFF 55%, #EFE9FF 100%);
+  }
+
+  .card-back-gradient {
+    background: linear-gradient(135deg, #382078 0%, #6538D4 100%);
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  .backface-hidden {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+}

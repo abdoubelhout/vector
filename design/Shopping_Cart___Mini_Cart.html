@@ -1,0 +1,364 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart — Vektor</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="bc39d4714a675f22===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-purple': '#6538D4',
+        'deep-purple': '#382078',
+        'light-blue': '#EAF3FF',
+        'secondary-blue': '#BBD7FF',
+        'pure-white': '#FFFFFF',
+        'main-text': '#171827',
+        'secondary-text': '#777B8C',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#6538D4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EFE9FF',
+        'light-on-primary-container': '#382078',
+        'light-secondary': '#382078',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EAF3FF',
+        'light-on-secondary-container': '#171827',
+        'light-tertiary': '#BBD7FF',
+        'light-on-tertiary': '#171827',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#171827',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EAF3FF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F9FF',
+        'light-surface-container': '#EAF3FF',
+        'light-surface-container-high': '#DCEBFF',
+        'light-surface-container-highest': '#BBD7FF',
+        'light-on-surface': '#171827',
+        'light-surface-variant': '#EAF3FF',
+        'light-on-surface-variant': '#6B6E7E',
+        'light-outline': '#777B8C',
+        'light-outline-variant': '#D5E0F0',
+        'light-inverse-surface': '#171827',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#CEBDFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-md': '64px',
+        'section-lg': '88px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alatsi"', 'sans-serif'],
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'card-flip': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-flip': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-flip': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-light-surface/95 border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-8 h-20 flex items-center justify-between gap-6">
+        <a href="../home/HomePage.html" class="flex items-center gap-2.5 shrink-0">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#6538D4"></rect>
+            <path d="M10 11L18 25L26 11" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="18" cy="12" r="2.5" fill="#BBD7FF"></circle>
+          </svg>
+          <span class="font-headline text-headline-sm text-light-on-surface">Vektor</span>
+        </a>
+        <nav aria-label="Main navigation" class="hidden md:flex items-center gap-8">
+          <a href="../home/HomePage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1">Home</a>
+          <a href="../products/ProductsListing.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1">Products</a>
+          <a href="../about/AboutUsPage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1">About Us</a>
+          <a href="../contact/ContactUsPage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1">Contact Us</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="toggleDrawer(true)" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+            <span>Mini-Cart Drawer</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1280px] mx-auto px-4 sm:px-8 py-10 w-full">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+        <div>
+          <h1 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Your Shopping Cart</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-1">3 items ready for dispatch. Win 10% off when you proceed to checkout.</p>
+        </div>
+        <a href="../products/ProductsListing.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:underline">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span>Continue Shopping</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Cart Items -->
+        <section class="lg:col-span-8 flex flex-col gap-4">
+          <!-- Item 1 -->
+          <article class="rounded-xl bg-light-surface border border-light-outline-variant p-5 flex flex-col sm:flex-row items-start sm:items-center gap-5">
+            <div class="w-24 h-24 rounded-lg bg-light-surface-container p-2 flex items-center justify-center shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQfulu9Xv8K0VUddb7rV85XHvdI4Z0UzxfYJ1siemTPqN7s0dhoEJLQvp1qCANl32CVOed8oVvrOJbLbYQh7jeUpztay1kXru_3p7MIKPaPPqFsudkA5VPPUhIlcSAVA2Mj2XDcKF4_f9lkqR2BEFi3AHRg-mc6D8lj_qevtxLsILVY1ycX7_c25sYa527wENCkkCU_oIELD4-qI45vPR6mXBKJtZdQqv5eSX9nk9N4UJ7QIpvrfBLLA" alt="Vektor Studio ANC Pro" class="w-20 h-20 object-contain" data-stitch-original-src="68b709b81a99e5fc===../../images/prod_headphones.jpg">
+            </div>
+            <div class="flex-1 flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Headphones &amp; Earbuds</span>
+              <a href="../product-detail/ProductDetailsPage.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary">Vektor Studio ANC Pro</a>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Variant: Obsidian Purple</span>
+            </div>
+            <div class="flex items-center gap-4 w-full sm:w-auto justify-between sm:justify-end">
+              <div class="inline-flex items-center border border-light-outline-variant rounded-md">
+                <button type="button" aria-label="Decrease quantity" class="w-8 h-9 flex items-center justify-center hover:bg-light-surface-container">−</button>
+                <span class="w-8 text-center font-label text-label-md tabular-nums">1</span>
+                <button type="button" aria-label="Increase quantity" class="w-8 h-9 flex items-center justify-center hover:bg-light-surface-container">+</button>
+              </div>
+              <div class="text-right min-w-[84px]">
+                <p class="font-title text-title-md text-light-on-surface tabular-nums">$249.00</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">$249.00 each</p>
+              </div>
+              <button type="button" aria-label="Remove item" class="w-9 h-9 rounded-md text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="rounded-xl bg-light-surface border border-light-outline-variant p-5 flex flex-col sm:flex-row items-start sm:items-center gap-5">
+            <div class="w-24 h-24 rounded-lg bg-light-surface-container p-2 flex items-center justify-center shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcHKhDh5X74d4OLzsD3AJbLTGM7ZHUJIgxWxZiUYB8k8jkPMIkNvpsK5harlGeFMBH72Z3iqVF2Zf-t_u22M5-0twq6KVmA5O4asuY3XKYhr09DHvrbIG-3qbxi7GPMmRF7YQqLLpYdPaWpP60XRo_SZMwlw_ZLHMzdY02EeGFwFA9o0qd408nqzEmqo574aVAeaMDWy60TAm37zLys1MtajiZ9n3jHSkeFHQK5UkCSylWIgKN1di8" alt="ChronoPulse Titanium S4" class="w-20 h-20 object-contain" data-stitch-original-src="b44c8d0415f9eb14===../../images/prod_smartwatch.jpg">
+            </div>
+            <div class="flex-1 flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Smartwatches</span>
+              <a href="../product-detail/ProductDetailsPage.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary">ChronoPulse Titanium S4</a>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Variant: 45mm Midnight Band</span>
+            </div>
+            <div class="flex items-center gap-4 w-full sm:w-auto justify-between sm:justify-end">
+              <div class="inline-flex items-center border border-light-outline-variant rounded-md">
+                <button type="button" aria-label="Decrease quantity" class="w-8 h-9 flex items-center justify-center hover:bg-light-surface-container">−</button>
+                <span class="w-8 text-center font-label text-label-md tabular-nums">1</span>
+                <button type="button" aria-label="Increase quantity" class="w-8 h-9 flex items-center justify-center hover:bg-light-surface-container">+</button>
+              </div>
+              <div class="text-right min-w-[84px]">
+                <p class="font-title text-title-md text-light-on-surface tabular-nums">$339.00</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">$339.00 each</p>
+              </div>
+              <button type="button" aria-label="Remove item" class="w-9 h-9 rounded-md text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="rounded-xl bg-light-surface border border-light-outline-variant p-5 flex flex-col sm:flex-row items-start sm:items-center gap-5">
+            <div class="w-24 h-24 rounded-lg bg-light-surface-container p-2 flex items-center justify-center shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOq6ysMBnEKI7rGFt2AO-W60w2hEJ3wGJ5vIT-VSoxmh9s6UN8bbToCgGvBpr6N_A5IV1vVrsdaS766LqZn3gby7DYkXGuSDiOd0lvMRTe9J0DlNISzlbriI3L-dVzWBu8EEku0iCpHH1k-iw897HEse1ol5QreKGgnVHAOhtWEjpcAEJk6qgnZUqwxqt2TvXzC4YZO9ncaRB1NQLCGkVoj-VfKOC87vYyx0ctULCZ6w_pvQ" alt="HyperGlide Pro 8K Mouse" class="w-20 h-20 object-contain" data-stitch-original-src="861674e3b15c6bd6===../../images/prod_mouse.jpg">
+            </div>
+            <div class="flex-1 flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Gaming Accessories</span>
+              <a href="../product-detail/ProductDetailsPage.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary">HyperGlide Pro 8K Mouse</a>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Variant: Frost White</span>
+            </div>
+            <div class="flex items-center gap-4 w-full sm:w-auto justify-between sm:justify-end">
+              <div class="inline-flex items-center border border-light-outline-variant rounded-md">
+                <button type="button" aria-label="Decrease quantity" class="w-8 h-9 flex items-center justify-center hover:bg-light-surface-container">−</button>
+                <span class="w-8 text-center font-label text-label-md tabular-nums">1</span>
+                <button type="button" aria-label="Increase quantity" class="w-8 h-9 flex items-center justify-center hover:bg-light-surface-container">+</button>
+              </div>
+              <div class="text-right min-w-[84px]">
+                <p class="font-title text-title-md text-light-on-surface tabular-nums">$79.00</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">$79.00 each</p>
+              </div>
+              <button type="button" aria-label="Remove item" class="w-9 h-9 rounded-md text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+              </button>
+            </div>
+          </article>
+        </section>
+
+        <!-- Order Summary -->
+        <aside class="lg:col-span-4 rounded-xl bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col gap-5">
+          <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Order Summary</h2>
+
+          <!-- Promo Code -->
+          <div class="flex items-center gap-2">
+            <input type="text" placeholder="Promo code" aria-label="Promo code" class="flex-1 rounded-md border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-sm text-light-on-surface">
+            <button type="button" class="px-4 py-2.5 rounded-md border border-light-outline-variant bg-light-surface font-label text-label-md text-light-primary hover:bg-light-primary-container">Apply</button>
+          </div>
+
+          <div class="flex flex-col gap-3 pt-4 border-t border-light-outline-variant font-body text-body-md">
+            <div class="flex items-center justify-between">
+              <span class="text-light-on-surface-variant">Subtotal (3 items)</span>
+              <span class="font-title text-light-on-surface tabular-nums">$667.00</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-light-on-surface-variant">Shipping</span>
+              <span class="font-label text-success">FREE</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-light-on-surface-variant">Promotional Discount</span>
+              <span class="font-body text-light-on-surface-variant tabular-nums">$0.00</span>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface">Total</span>
+              <span class="font-headline text-headline-sm text-light-on-surface tabular-nums">$667.00</span>
+            </div>
+          </div>
+
+          <div class="rounded-lg bg-light-primary-container p-3.5 flex items-center gap-3">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">redeem</span>
+            <p class="font-body text-body-sm text-light-on-primary-container">
+              Unlock an instant <strong>10% OFF ($66.70)</strong> by playing our quick memory game at checkout!
+            </p>
+          </div>
+
+          <a href="../game-intro/GameIntroPopup.html" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors shadow-md">
+            <span>Proceed to Checkout</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Mini-Cart Slide-Over Drawer -->
+    <div id="mini-cart-drawer" hidden class="fixed inset-0 z-50 bg-light-on-surface/40 flex justify-end">
+      <div class="w-full max-w-md bg-light-surface min-h-screen p-6 flex flex-col justify-between shadow-2xl border-l border-light-outline-variant">
+        <div>
+          <div class="flex items-center justify-between pb-4 border-b border-light-outline-variant">
+            <h2 class="font-title text-title-lg text-light-on-surface">Mini Cart (3)</h2>
+            <button type="button" onclick="toggleDrawer(false)" aria-label="Close mini cart" class="w-9 h-9 rounded-full hover:bg-light-surface-container inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <div class="py-5 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQfulu9Xv8K0VUddb7rV85XHvdI4Z0UzxfYJ1siemTPqN7s0dhoEJLQvp1qCANl32CVOed8oVvrOJbLbYQh7jeUpztay1kXru_3p7MIKPaPPqFsudkA5VPPUhIlcSAVA2Mj2XDcKF4_f9lkqR2BEFi3AHRg-mc6D8lj_qevtxLsILVY1ycX7_c25sYa527wENCkkCU_oIELD4-qI45vPR6mXBKJtZdQqv5eSX9nk9N4UJ7QIpvrfBLLA" alt="Vektor Studio ANC Pro" class="w-14 h-14 rounded-md bg-light-surface-container p-1 object-contain" data-stitch-original-src="68b709b81a99e5fc===../../images/prod_headphones.jpg">
+              <div class="flex-1">
+                <p class="font-title text-title-sm text-light-on-surface">Vektor Studio ANC Pro</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Qty 1 · $249.00</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcHKhDh5X74d4OLzsD3AJbLTGM7ZHUJIgxWxZiUYB8k8jkPMIkNvpsK5harlGeFMBH72Z3iqVF2Zf-t_u22M5-0twq6KVmA5O4asuY3XKYhr09DHvrbIG-3qbxi7GPMmRF7YQqLLpYdPaWpP60XRo_SZMwlw_ZLHMzdY02EeGFwFA9o0qd408nqzEmqo574aVAeaMDWy60TAm37zLys1MtajiZ9n3jHSkeFHQK5UkCSylWIgKN1di8" alt="ChronoPulse Titanium S4" class="w-14 h-14 rounded-md bg-light-surface-container p-1 object-contain" data-stitch-original-src="b44c8d0415f9eb14===../../images/prod_smartwatch.jpg">
+              <div class="flex-1">
+                <p class="font-title text-title-sm text-light-on-surface">ChronoPulse Titanium S4</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Qty 1 · $339.00</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOq6ysMBnEKI7rGFt2AO-W60w2hEJ3wGJ5vIT-VSoxmh9s6UN8bbToCgGvBpr6N_A5IV1vVrsdaS766LqZn3gby7DYkXGuSDiOd0lvMRTe9J0DlNISzlbriI3L-dVzWBu8EEku0iCpHH1k-iw897HEse1ol5QreKGgnVHAOhtWEjpcAEJk6qgnZUqwxqt2TvXzC4YZO9ncaRB1NQLCGkVoj-VfKOC87vYyx0ctULCZ6w_pvQ" alt="HyperGlide Pro 8K Mouse" class="w-14 h-14 rounded-md bg-light-surface-container p-1 object-contain" data-stitch-original-src="861674e3b15c6bd6===../../images/prod_mouse.jpg">
+              <div class="flex-1">
+                <p class="font-title text-title-sm text-light-on-surface">HyperGlide Pro 8K Mouse</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Qty 1 · $79.00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface-variant">Subtotal</span>
+            <span class="font-title text-title-lg text-light-on-surface tabular-nums">$667.00</span>
+          </div>
+          <a href="../game-intro/GameIntroPopup.html" class="w-full inline-flex items-center justify-center px-5 py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary">Proceed to Checkout</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-10 mt-auto">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span class="font-headline text-headline-sm">Vektor</span>
+        <p class="font-body text-body-sm text-light-inverse-on-surface/75">© 2026 Vektor Electronics Inc. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function toggleDrawer(open) {
+      const el = document.getElementById('mini-cart-drawer');
+      if (open) el.removeAttribute('hidden');
+      else el.setAttribute('hidden', '');
+    }
+  </script>
+
+
+</body></html>

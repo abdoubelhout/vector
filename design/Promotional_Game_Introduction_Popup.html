@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Gift Before Checkout — Vektor</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="bc39d4714a675f22===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-purple': '#6538D4',
+        'deep-purple': '#382078',
+        'light-blue': '#EAF3FF',
+        'secondary-blue': '#BBD7FF',
+        'pure-white': '#FFFFFF',
+        'main-text': '#171827',
+        'secondary-text': '#777B8C',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#6538D4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EFE9FF',
+        'light-on-primary-container': '#382078',
+        'light-secondary': '#382078',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EAF3FF',
+        'light-on-secondary-container': '#171827',
+        'light-tertiary': '#BBD7FF',
+        'light-on-tertiary': '#171827',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#171827',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EAF3FF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F9FF',
+        'light-surface-container': '#EAF3FF',
+        'light-surface-container-high': '#DCEBFF',
+        'light-surface-container-highest': '#BBD7FF',
+        'light-on-surface': '#171827',
+        'light-surface-variant': '#EAF3FF',
+        'light-on-surface-variant': '#6B6E7E',
+        'light-outline': '#777B8C',
+        'light-outline-variant': '#D5E0F0',
+        'light-inverse-surface': '#171827',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#CEBDFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-md': '64px',
+        'section-lg': '88px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alatsi"', 'sans-serif'],
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'card-flip': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-flip': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-flip': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .modal-gradient { background: linear-gradient(145deg, #382078 0%, #6538D4 60%, #4E28B3 100%); }
+  </style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex items-center justify-center p-4 sm:p-8 relative">
+
+    <!-- Modal Container -->
+    <div role="dialog" aria-modal="true" aria-labelledby="promo-title" class="w-full max-w-xl rounded-2xl overflow-hidden shadow-2xl border border-light-outline-variant bg-light-surface">
+      <!-- Top Purple Gradient Banner -->
+      <div class="modal-gradient p-8 sm:p-10 text-light-on-primary text-center relative">
+        <a href="../cart/ShoppingCartDrawer.html" aria-label="Close popup" class="w-9 h-9 rounded-full bg-light-surface/15 hover:bg-light-surface/25 text-light-on-primary inline-flex items-center justify-center absolute top-4 right-4">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </a>
+
+        <!-- Gadget Illustrations Row -->
+        <div class="flex items-center justify-center gap-4 mb-6">
+          <div class="w-14 h-14 rounded-xl bg-light-surface-container flex items-center justify-center p-2 shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQfulu9Xv8K0VUddb7rV85XHvdI4Z0UzxfYJ1siemTPqN7s0dhoEJLQvp1qCANl32CVOed8oVvrOJbLbYQh7jeUpztay1kXru_3p7MIKPaPPqFsudkA5VPPUhIlcSAVA2Mj2XDcKF4_f9lkqR2BEFi3AHRg-mc6D8lj_qevtxLsILVY1ycX7_c25sYa527wENCkkCU_oIELD4-qI45vPR6mXBKJtZdQqv5eSX9nk9N4UJ7QIpvrfBLLA" alt="Headphones" class="w-full h-full object-contain rounded" data-stitch-original-src="68b709b81a99e5fc===../../images/prod_headphones.jpg">
+          </div>
+          <div class="w-16 h-16 rounded-xl bg-light-surface flex items-center justify-center p-2 shadow-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcHKhDh5X74d4OLzsD3AJbLTGM7ZHUJIgxWxZiUYB8k8jkPMIkNvpsK5harlGeFMBH72Z3iqVF2Zf-t_u22M5-0twq6KVmA5O4asuY3XKYhr09DHvrbIG-3qbxi7GPMmRF7YQqLLpYdPaWpP60XRo_SZMwlw_ZLHMzdY02EeGFwFA9o0qd408nqzEmqo574aVAeaMDWy60TAm37zLys1MtajiZ9n3jHSkeFHQK5UkCSylWIgKN1di8" alt="Smartwatch" class="w-full h-full object-contain rounded" data-stitch-original-src="b44c8d0415f9eb14===../../images/prod_smartwatch.jpg">
+          </div>
+          <div class="w-14 h-14 rounded-xl bg-light-surface-container flex items-center justify-center p-2 shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhnTm-LkMpfpBICNVlkfknyHOfZlhVJ3S6zDvyY3qQen1gjB_KFsdadkSq79Na0iI8-eQ4Cpqqnh2eIlBT1XT7fvCnlD_XkIvVZR6lq3nqj64JD7OJ_k1GBF7x9ZG0XYCErj5xW9VyUZdcX_8UsGMBUCngpegdac1rSE6CI2aQLMm3I57pLrc6VPIyosAZkMQE6T7I5_4OjFhJEtH-mU9IZreP8_uVejPYWat5M_7kqOYc2vR6" alt="Speaker" class="w-full h-full object-contain rounded" data-stitch-original-src="9331d5499feeb43e===../../images/prod_speaker.jpg">
+          </div>
+        </div>
+
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-md mb-4">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">auto_awesome</span>
+          Checkout Bonus
+        </span>
+
+        <h1 id="promo-title" class="font-headline text-headline-lg-mobile sm:text-headline-lg text-balance" data-design-text-token="headline-lg">
+          A Special Gift Before You Checkout!
+        </h1>
+        <p class="font-body text-body-lg opacity-90 mt-3 max-w-md mx-auto" data-design-text-token="body-lg">
+          Test your memory and unlock an exclusive 10% discount on your order.
+        </p>
+      </div>
+
+      <!-- Instructions & Actions -->
+      <div class="p-8 bg-light-surface flex flex-col gap-6">
+        <div class="rounded-xl bg-light-surface-container border border-light-outline-variant p-4 flex items-start gap-3.5">
+          <span class="material-symbols-outlined text-[24px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">neurology</span>
+          <div>
+            <p class="font-title text-title-sm text-light-on-surface">How to Play</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">
+              Memorize the 8 gadget cards for 5 seconds, then find all 4 matching pairs after they are shuffled.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <a href="../game-play/MemoryCardGame.html" class="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors shadow-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">playing_cards</span>
+            <span>Play &amp; Win 10% OFF</span>
+          </a>
+          <a href="../checkout/CheckoutPage.html" class="w-full inline-flex items-center justify-center px-6 py-3 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-lg hover:bg-light-surface-container transition-colors">
+            Skip and Continue to Checkout
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+</body></html>

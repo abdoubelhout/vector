@@ -1,0 +1,6 @@
+{
+  "name": "Vektor",
+  "description": "Precision spatial audio, wearables, and smart desk hardware by Vektor Electronics — featuring an interactive memory card game checkout discount challenge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
